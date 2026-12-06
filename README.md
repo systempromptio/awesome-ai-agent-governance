@@ -320,6 +320,7 @@ Interactive tools that answer common governance questions without a signup. Each
 
 - [Datasheets for Datasets](https://arxiv.org/abs/1803.09010) - Microsoft Research framework for documenting dataset provenance, composition, collection process, and recommended uses.
 - [DVC](https://dvc.org/) - Git-like versioning for ML datasets and models. Reproducible pipelines, experiment tracking, and audit trail for training data and model artifacts.
+- [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) - Record of what AI model releases and benchmarks disclose about the people behind their human data (headcount, pay, vendor), with sources; CSV and JSON downloads. Disclosure: submitted by its maintainer.
 - [Great Expectations](https://greatexpectations.io/) - Data quality validation framework. Define expectations for training and inference data and alert when data drifts outside governance bounds.
 - [Hugging Face Model Cards](https://huggingface.co/docs/hub/model-cards) - Implementation guide and templates for model cards on the Hugging Face Hub.
 - [MLflow Model Registry](https://mlflow.org/docs/latest/model-registry.html) - Centralised model store with versioning, stage transitions, and approval workflows.
