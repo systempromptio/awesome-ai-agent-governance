@@ -234,6 +234,7 @@ Interactive tools that answer common governance questions without a signup. Each
 - [webmcp-gate](https://github.com/hon2be/webmcp-gate) - Local relay that lets Claude Code, Codex or another MCP client call the tools a web page registers, for a tab the user is logged in to. The relay listens on 127.0.0.1 only, accepts only listed origins, requires a mutual pairing proof, and holds risky calls until a person approves them in the page. MIT, experimental alpha (0.1.0-alpha.2), checked on macOS only.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies.
 - [provio](https://github.com/writ-agent/provio) - One `provio.yaml` policy (native DSL, Rego or Cedar) checked before every tool call from Claude Code, Codex, Gemini CLI, Cursor, Windsurf, MCP clients and agent SDKs; every decision recorded in a hash-chained, tamper-evident ledger with signed receipts.
+- [zhann](https://github.com/oguzhan-yildirim/zhann) - Visual multi-agent workflow canvas and blind-jury MCP conductor with Permission Bubbles (path/shell/git/MCP scoping), static blind-wall context validation, SHA-256 evidence hashing, host-gated human-only checkpoints, and secret-redacted HTML replays across Claude Code, Codex, Cursor, Antigravity, and Gemini CLI. MIT, zero telemetry, npm `zhann`. Disclosure: submitted by its maintainer.
 
 ---
 
