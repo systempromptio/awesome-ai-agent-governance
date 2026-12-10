@@ -253,6 +253,7 @@ Interactive tools that answer common governance questions without a signup. Each
 - [OPA Rego Playground](https://play.openpolicyagent.org/) - Browser-based environment for writing and testing OPA/Rego policies without local setup.
 - [Ory Keto](https://github.com/ory/keto) - Open-source permission server implementing Google Zanzibar's relation-based access control model for fine-grained agent tool permissions.
 - [Submilli](https://github.com/submilli/submilli-runtime) - Secure runtime for code-mode agents. Each program runs in its own WebAssembly sandbox, and you decide what it may do: semantic permissions over operations, resources and argument values, default deny, with optional human approval. Runs are durable by default: after a restart they resume where they left off, without repeating finished steps. Apache-2.0.
+- [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal) - Statically typed agent workflow language, versioned IR, VM, and Cranelift JIT/AOT runtime that enforces declared tool capabilities, effects, nested execution budgets, and sealed `Secret<T>` leak boundaries before execution, routing side effects through an external authorization point with append-only JSONL checkpoint/resume (`JournalStore`). BSL 1.1 source-available (free for personal, homelab, learning, research, and open-source use; converts to Apache 2.0 after 4 years). Disclosure: submitted by the ZeroLog team.
 
 ---
 
