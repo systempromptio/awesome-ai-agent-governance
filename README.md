@@ -140,6 +140,7 @@ A governed agent runs with least-privilege tool access, an immutable audit trail
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries. Task start freezes the protected target SHA and creates a dedicated branch/worktree per task; the merge queue owns risk-based review (low risk has no semantic reviewer, high risk two sequential reviewers on one frozen candidate, stopping as REVIEW_FINDINGS_EXHAUSTED rather than an unbounded review loop). Workflow runs retain declared receipt hashes and terminal manifests as receipt-backed repository changes. Orchestrates Pi and Codex subagents. MIT licensed, npm installable as @yylo/cli.
 
 ---
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed Python 3.10+ offline release-evidence verifier (stdlib-only SHA-256 hash chains and `MANIFEST.sha256`, optional `cryptography` extra for Ed25519) and .NET vs SQL Server rounding parity CLI, paired with a free, zero-signup read-only MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`).
 
 ## Free Governance Tools
 
