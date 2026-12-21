@@ -253,6 +253,7 @@ Interactive tools that answer common governance questions without a signup. Each
 ---
 
 ## Policy Engines and Authorisation
+
 - [OpenFGA](https://github.com/openfga/openfga) - Fine-grained authorization system inspired by Google Zanzibar, for relationship-based access control over agents, tools, and data.
 - [Agent Gorgon](https://github.com/hermes-labs-ai/agent-gorgon) - User-space runtime policy guard for agent process trees that observes process, file, and network activity, records JSONL decisions, and can attempt SIGSTOP or SIGKILL on reviewed triggers; audit-only mode rehearses policy without signaling. Apache-2.0.
 - [agent-approval-gate (tonydzi)](https://github.com/tonydzi/agent-approval-gate) - MIT, standard-library Python gate that sorts agent actions into classes A to E, asks a named human in a chat channel only about the risky ones (money, irreversible deletes, secrets, legal), counts replies only from listed approver ids, escalates on silence and then gives up, and records each decision in a local SQLite store and JSONL log. Disclosure: submitted by its maintainer.
