@@ -353,6 +353,7 @@ Interactive tools that answer common governance questions without a signup. Each
 ## Model and Data Governance
 
 - [Datasheets for Datasets](https://arxiv.org/abs/1803.09010) - Microsoft Research framework for documenting dataset provenance, composition, collection process, and recommended uses.
+- [Diasso Scan](https://github.com/diasso-dev/diasso-scan) - MIT Go CLI and stdio MCP server that reads a codebase and lists the AI providers and models it sends data to, with the file and line for each, and drafts an AI subprocessor table from that. Static pattern matching, so a provider chosen only in runtime config is not seen. Disclosure: submitted by its maintainer.
 - [DVC](https://dvc.org/) - Git-like versioning for ML datasets and models. Reproducible pipelines, experiment tracking, and audit trail for training data and model artifacts.
 - [Expert Data for AI: Models and benchmarks](https://expertdataforai.com/models-and-benchmarks/) - Record of what AI model releases and benchmarks disclose about the people behind their human data (headcount, pay, vendor), with sources; CSV and JSON downloads. Disclosure: submitted by its maintainer.
 - [Great Expectations](https://greatexpectations.io/) - Data quality validation framework. Define expectations for training and inference data and alert when data drifts outside governance bounds.
