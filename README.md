@@ -367,6 +367,7 @@ Interactive tools that answer common governance questions without a signup. Each
 - [Model Cards](https://modelcards.withgoogle.com/about) - Google's framework for documenting AI model characteristics, performance, and limitations. De-facto standard for transparent model disclosure.
 - [Sigstore](https://www.sigstore.dev/) - Cryptographic signing infrastructure for software artifacts. Enables verification that a model came from a trusted build process.
 - [SLSA](https://slsa.dev/) - Supply-chain Levels for Software Artifacts applied to ML models and training pipelines. Defines four assurance levels from basic to hermetic builds.
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - Zero-dependency MIT Node.js stdio and Streamable HTTP MCP server (`v1.0.7` on the Official MCP Registry), CLI (`sophon-pdf-audit`), and Agent Skill that inspects PDF bytes and single-stage `/FlateDecode` streams locally in memory before documents enter LLM context, RAG pipelines, or external shares — flagging fake black-box redaction overlays, residual `/Info`/XMP metadata, incremental `%%EOF` save history, annotations/AcroForm/OCG layers, and optional canary strings, with OASIS SARIF 2.1.0 output. Read-only static inspection; does not decrypt encrypted PDFs, decode multi-stage/non-FlateDecode filters, or OCR rasterized images. Disclosure: submitted by its maintainer.
 
 ---
 
