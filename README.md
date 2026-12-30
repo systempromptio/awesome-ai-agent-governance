@@ -270,6 +270,7 @@ Interactive tools that answer common governance questions without a signup. Each
 - [zhann](https://github.com/oguzhan-yildirim/zhann) - Visual multi-agent workflow canvas and blind-jury MCP conductor with Permission Bubbles (path/shell/git/MCP scoping), static blind-wall context validation, SHA-256 evidence hashing, host-gated human-only checkpoints, and secret-redacted HTML replays across Claude Code, Codex, Cursor, Antigravity, and Gemini CLI. MIT, zero telemetry, npm `zhann`. Disclosure: submitted by its maintainer.
 
 ---
+- [Alook](https://alook.ai/agents) - Open-source (Apache-2.0) multiplayer AI team chat and local daemon for Claude Code, Codex, and OpenCode with human-in-the-loop shared channels and local PII hard-block guardrails ([GitHub](https://github.com/alookai/alook)).
 
 ## Policy Engines and Authorisation
 
